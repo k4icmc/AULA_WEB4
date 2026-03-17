@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>5 Cards Responsivos</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+  }
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    width: 100%;
+  }
+  .card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+    transition: box-shadow 0.3s;
+  }
+  .card:hover {
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  }
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+  .card h3 {
+    margin: 12px 0 6px;
+    font-size: 1.1em;
+    text-align: center;
+  }
+  .card p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #555;
+    text-align: center;
+  }
+  @media (max-width: 480px) {
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .card img {
+      height: 160px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/women/21.jpg" alt="Foto 1" />
+      <h3>Ana Silva</h3>
+      <p>Designer gráfica apaixonada por arte digital.</p>
+    </div>
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/men/34.jpg" alt="Foto 2" />
+      <h3>Bruno Costa</h3>
+      <p>Fotógrafo especializado em paisagens urbanas.</p>
+    </div>
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Foto 3" />
+      <h3>Carla Mendes</h3>
+      <p>Engenheira de software focada em IA.</p>
+    </div>
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/men/56.jpg" alt="Foto 4" />
+      <h3>Diego Ferreira</h3>
+      <p>Desenvolvedor front-end e entusiasta de UX.</p>
+    </div>
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/women/67.jpg" alt="Foto 5" />
+      <h3>Elisa Ramos</h3>
+      <p>Consultora de marketing digital e SEO.</p>
+    </div>
+  </div>
+</body>
+</html>
